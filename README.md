@@ -42,3 +42,9 @@ pnpm run dev
 - Comlink (for background workers)
 - Vitest + Playwright (testing)
 - Icons: https://icon-sets.iconify.design/
+
+## Community translations
+
+These are maintained by the community and may lag behind upstream:
+
+- [简体中文 (Simplified Chinese)](https://zhilin-sam.github.io/recalc-cn/) - [source](https://github.com/ZhiLin-Sam/recalc-cn)
